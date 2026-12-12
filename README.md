@@ -1,3 +1,4 @@
+<img width="365" height="372" alt="Screenshot 2026-12-12 020610" src="https://github.com/user-attachments/assets/7b2dc087-9cca-449a-82aa-7e51fbfb6878" />
 # CAMINOS — GTA VI Story Trainer (PS5)
 
 **By: GronnedWaffel**
