@@ -1,2 +1,0 @@
-# gta-vi-story-trainer
-
